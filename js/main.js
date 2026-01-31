@@ -4437,7 +4437,7 @@ alt="favicon">
                                     class="searchEngineI" 
                                     style="margin-left: 0; width: 100%;" 
                                     id="wispUrlInput" 
-                                    value="${localStorage.getItem('nOS_wispUrl') || 'wss://wisp.rhw.one/'}"
+                                    value="${localStorage.getItem('nOS_wispUrl') || 'wss://vapor.onl/wisp/'}"
                                     placeholder="wss://..."
                                     onchange="changeWispUrl(this.value)">
                                 <button class="settings-action-btn" onclick="resetWispUrl()" style="padding: 0 1rem; margin-left: 0.5rem;">
@@ -17484,7 +17484,7 @@ function executeTool_GetAvailableOptions(params) {
       },
       urls: {
         wispUrl: {
-          current: localStorage.getItem('nOS_wispUrl') || 'wss://wisp.rhw.one/',
+          current: localStorage.getItem('nOS_wispUrl') || 'wss://vapor.onl/wisp/',
           description: 'Wisp proxy URL for browser'
         },
         bareUrl: {
@@ -17764,7 +17764,7 @@ function changeWispUrl(url) {
 }
 
 function resetWispUrl() {
-  const defaultUrl = 'wss://wisp.rhw.one/';
+  const defaultUrl = 'wss://vapor.onl/wisp/';
   localStorage.setItem('nOS_wispUrl', defaultUrl);
   const input = document.getElementById('wispUrlInput');
   if (input) input.value = defaultUrl;
